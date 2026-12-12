@@ -1,0 +1,1 @@
+SELECT obs_id,s_ra,s_dec,s_region,t_min,t_max,t_exptime,instrument_name FROM ivoa.obscore WHERE obs_collection='ROMAN' AND obs_id LIKE 'r01054%' AND access_url LIKE '%cal.asdf'
