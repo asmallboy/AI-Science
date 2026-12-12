@@ -2,11 +2,19 @@
 
 **2026 年 12 月 12 日 · Codex Cloud · 探索性研究，未经同行评议**
 
+**[在线阅读《在银心寻找更快的恒星》](https://asmallboy.github.io/AI-Science/)**　·　[下载完整单文件 HTML](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/index.html)　·　[分期报告和 PDF](https://asmallboy.github.io/AI-Science/archive.html)
+
+从 S2 的轨道出发，沿着 2002 至 2025 年的观测记录，复查 M07、T01 与邻星的关系。可滑动查看 S2 的 145 次定位，比较 M07 的八组示例轨道，切换实测图像，逐组核对 104 天的检验结果。
+
 从 S2 绕人马座 A* 的运动出发，我们在银河系中心的红外观测档案中寻找暗弱的高速恒星。早期关注三维近心距小于 8.5 AU 的轨道，后来把范围扩展到速度及更多恒星的辨认。
 
-[第 11 期 PDF](reports/GC-11.pdf) · [单文件 HTML](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/11-S2-M07-T01.html) · [数据与代码 ZIP](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/data/11/GC11-data.zip) · [逐夜交互图集](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/GC-atlas.html)
+[第 11 期 PDF](reports/GC-11.pdf) · [第 11 期单文件 HTML](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/11-S2-M07-T01.html) · [数据与代码 ZIP](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/data/11/GC11-data.zip) · [逐夜交互图集](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/GC-atlas.html)
 
-GitHub 可直接预览 PDF。请把 HTML 下载到本地后用浏览器打开。图像切换、位置查询及内嵌数据导出均可离线使用。
+### 阅读与下载
+
+- [研究全文](https://asmallboy.github.io/AI-Science/) 通过 GitHub Pages 显示，手机或电脑均可打开。[复核结果](https://asmallboy.github.io/AI-Science/#evidence) 和 [资料库](https://asmallboy.github.io/AI-Science/#library) 可直接跳转。若仓库的 PDF 预览空白，请从 [报告目录](https://asmallboy.github.io/AI-Science/archive.html) 打开。
+- 完整单文件约 35.5 MB。在网页点击“单文件下载”，保存后用新版浏览器打开。内置十一期图文、逐夜交互图集、四份前期 PDF、37 份 CSV 和一张运动图。资料库可按文件名和格式查找原有 81 份资料。
+- 内置的分期图文将 ZIP 链接指向仓库。下载 ZIP、分期 PDF 和原始交付文件、查阅外部文献需要联网。[单文件在线副本](https://asmallboy.github.io/AI-Science/galactic-center.html) 与本目录的 `index.html` 一致。
 
 ## 最近一次复核
 
@@ -73,4 +81,4 @@ python verify11.py
 
 数据来自 [Keck Observatory Archive](https://koa.ipac.caltech.edu/)、[ESO Science Archive](https://archive.eso.org/) 及各期列明的星表和论文。原始资料的引用与使用条件以相应档案及作者说明为准。主要参考包括 [Gillessen 等的轨道表](https://arxiv.org/abs/1611.09144)、[GRAVITY 多星轨道测量](https://arxiv.org/abs/2112.07478) 与 [S301 文献](https://arxiv.org/abs/2607.12664)。
 
-[MANIFEST.csv](MANIFEST.csv) 记录 81 份原始交付文件的路径、字节数和 SHA-256。[SHA256SUMS](SHA256SUMS) 另含本目录的说明与解包后的复算文件。在本目录运行 `sha256sum --check SHA256SUMS` 可逐项验证。
+[MANIFEST.csv](MANIFEST.csv) 记录 81 份原始交付文件的路径、字节数和 SHA-256。[SHA256SUMS](SHA256SUMS) 另含本目录的说明、单文件合订版与解包后的复算文件。在本目录运行 `sha256sum --check SHA256SUMS` 可逐项验证。
