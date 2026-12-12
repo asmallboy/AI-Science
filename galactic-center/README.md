@@ -2,13 +2,13 @@
 
 **2026 年 12 月 12 日 · Codex Cloud · 探索性研究，未经同行评议**
 
-**[在线阅读《在银心寻找更快的恒星》](https://asmallboy.github.io/AI-Science/)**　·　[下载完整单文件 HTML](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/index.html)　·　[分期报告和 PDF](https://asmallboy.github.io/AI-Science/archive.html)
+**[在线阅读《在银心寻找更快的恒星》](https://asmallboy.github.io/AI-Science/)**　·　[单文件 HTML 下载入口](https://asmallboy.github.io/AI-Science/#download)　·　[分期报告和 PDF](https://asmallboy.github.io/AI-Science/archive.html)
 
 从 S2 的轨道出发，沿着 2002 至 2025 年的观测记录，复查 M07、T01 与邻星的关系。可滑动查看 S2 的 145 次定位，比较 M07 的八组示例轨道，切换实测图像，逐组核对 104 天的检验结果。
 
-从 S2 绕人马座 A* 的运动出发，我们在银河系中心的红外观测档案中寻找暗弱的高速恒星。早期关注三维近心距小于 8.5 AU 的轨道，后来把范围扩展到速度及更多恒星的辨认。
+最初的目标是寻找三维近心距小于 8.5 AU 的暗弱恒星，后来也考察能否超过 S301 的文献速度，并扩大了星表比对范围。
 
-[第 11 期 PDF](reports/GC-11.pdf) · [第 11 期单文件 HTML](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/11-S2-M07-T01.html) · [数据与代码 ZIP](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/data/11/GC11-data.zip) · [逐夜交互图集](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/GC-atlas.html)
+[第 11 期 PDF](https://asmallboy.github.io/AI-Science/reports/GC-11.pdf) · [第 11 期网页](https://asmallboy.github.io/AI-Science/reports/11.html) · [数据与代码 ZIP](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/data/11/GC11-data.zip) · [逐夜交互图集](https://asmallboy.github.io/AI-Science/reports/atlas.html)
 
 ### 阅读与下载
 
@@ -36,23 +36,23 @@ M07 唯一同时通过的观测日为 2019 年 6 月 30 日，这一天已参与
 
 ## 报告与数据
 
-早期报告保留了当时的假设和数值。追踪同一候选时，请同时查阅后续复核。
+[分期下载目录](https://asmallboy.github.io/AI-Science/archive.html) 提供各期 HTML 原件。早期报告保留了当时的假设和数值。追踪同一候选时，请同时查阅后续复核。
 
-| 期次 | 研究主题 | PDF | 单文件 HTML | 数据与复算资料 |
+| 期次 | 研究主题 | PDF | 网页 | 数据与复算资料 |
 | --- | --- | --- | --- | --- |
-| 11 | 银心的两个暗弱光点 | [阅读](reports/GC-11.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/11-S2-M07-T01.html) | [资料](data/11/) |
-| 10 | 谁比 S301 更快？ | [阅读](reports/GC-10.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/10-S2-speed-census.html) | [资料](data/10/) |
-| 09 | M07 的跨年连线与轨道歧义 | [阅读](reports/GC-09.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/09-S2-M07-arc.html) | [资料](data/09/) |
-| 08 | M07 的邻星与光谱检验 | [阅读](reports/GC-08.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/08-S2-M07-check.html) | [资料](data/08/) |
-| 07 | M07 的 ERIS 光谱复查 | [阅读](reports/GC-07.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/07-S2-M07-ERIS.html) | [资料](data/07/) |
-| 06 | M07 与四段曝光里的光点 | [阅读](reports/GC-06.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/06-S2-M07.html) | [资料](data/06/) |
-| 05 | 银心东侧的十二夜 | [阅读](reports/GC-05.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/05-S2-crowded-field.html) | [资料](data/05/) |
-| 04 | 第五个点还能用吗？ | [阅读](reports/GC-04.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/04-S2-archive-reassessment.html) | [资料](data/04/) |
-| 03 | 五个位置，几条轨道？ | [阅读](reports/GC-03.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/03-S2-deep-search.html) | [资料](data/03/) |
-| 02 | 银心西北侧的光点再追踪 | [阅读](reports/GC-02.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/02-S2-follow-up.html) | [资料](data/02/) |
-| 01 | 在银心寻找更快的恒星 | [阅读](reports/GC-01.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/01-S2-Galactic-Centre.html) | [资料](data/01/) |
+| 11 | 银心的两个暗弱光点 | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-11.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/11.html) | [资料](data/11/) |
+| 10 | 谁比 S301 更快？ | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-10.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/10.html) | [资料](data/10/) |
+| 09 | M07 的跨年连线与轨道歧义 | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-09.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/09.html) | [资料](data/09/) |
+| 08 | M07 的邻星与光谱检验 | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-08.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/08.html) | [资料](data/08/) |
+| 07 | M07 的 ERIS 光谱复查 | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-07.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/07.html) | [资料](data/07/) |
+| 06 | M07 与四段曝光里的光点 | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-06.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/06.html) | [资料](data/06/) |
+| 05 | 银心东侧的十二夜 | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-05.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/05.html) | [资料](data/05/) |
+| 04 | 第五个点还能用吗？ | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-04.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/04.html) | [资料](data/04/) |
+| 03 | 五个位置，几条轨道？ | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-03.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/03.html) | [资料](data/03/) |
+| 02 | 银心西北侧的光点再追踪 | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-02.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/02.html) | [资料](data/02/) |
+| 01 | 在银心寻找更快的恒星 | [阅读](https://asmallboy.github.io/AI-Science/reports/GC-01.pdf) | [在线阅读](https://asmallboy.github.io/AI-Science/reports/01.html) | [资料](data/01/) |
 
-[第 01–05 期合订本 PDF](collections/GC-reports-01-05.pdf) · [第 01–05 期 HTML 合集](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/collections/GC-reports-01-05.zip)
+[第 01–05 期合订本 PDF](https://asmallboy.github.io/AI-Science/reports/GC-reports-01-05.pdf) · [第 01–05 期 HTML 合集](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/collections/GC-reports-01-05.zip)
 
 ## 第 11 期复算
 
@@ -72,10 +72,10 @@ python verify11.py
 
 | 内容 | 研究报告 | 附件 |
 | --- | --- | --- |
-| S301 的近心速度与文献复核 | [PDF](earlier/S301.pdf) | [代码与表格](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/S301-data.zip) |
-| 银心暗弱恒星初查 | [PDF](earlier/GC-search.pdf) | [初查资料](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-review.zip) |
-| 2018–2025 年干涉观测扩展 | [PDF](earlier/GC-extended.pdf) | [数据与程序](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-extended.zip) |
-| 2002–2023 年 VLT 与 Keck 近红外影像 | [PDF](earlier/GC-archive.pdf) | [数据与程序](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-archive.zip) · [位置表](earlier/GC-positions.csv) · [运动图](earlier/GC-motion.png) |
+| S301 的近心速度与文献复核 | [PDF](https://asmallboy.github.io/AI-Science/reports/S301.pdf) | [代码与表格](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/S301-data.zip) |
+| 银心暗弱恒星初查 | [PDF](https://asmallboy.github.io/AI-Science/reports/GC-search.pdf) | [初查资料](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-review.zip) |
+| 2018–2025 年干涉观测扩展 | [PDF](https://asmallboy.github.io/AI-Science/reports/GC-extended.pdf) | [数据与程序](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-extended.zip) |
+| 2002–2023 年 VLT 与 Keck 近红外影像 | [PDF](https://asmallboy.github.io/AI-Science/reports/GC-archive.pdf) | [数据与程序](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-archive.zip) · [位置表](earlier/GC-positions.csv) · [运动图](earlier/GC-motion.png) |
 
 ## 数据来源和完整性
 
