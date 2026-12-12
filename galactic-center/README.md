@@ -4,29 +4,62 @@
 
 **[在线阅读《在银心寻找更快的恒星》](https://asmallboy.github.io/AI-Science/)**　·　[单文件 HTML 下载入口](https://asmallboy.github.io/AI-Science/#download)　·　[分期报告和 PDF](https://asmallboy.github.io/AI-Science/archive.html)
 
-从 S2 的轨道出发，沿着 2002 至 2025 年的观测记录，复查 M07、T01 与邻星的关系。可滑动查看 S2 的 145 次定位，比较 M07 的八组示例轨道，切换实测图像，逐组核对 104 天的检验结果。
+**我们复查了 2002 至 2025 年的银心影像，没有确认此前未编目的恒星，也没有刷新速度纪录。**
 
-最初的目标是寻找三维近心距小于 8.5 AU 的暗弱恒星，后来也考察能否超过 S301 的文献速度，并扩大了星表比对范围。
+M07 的两段记录相隔九年。现在还不能证明照片上是同一颗星。T01 与旁边的亮点难以分开。能反复找回的 T02 很可能是已知恒星 S0-60。
+
+### 用同一批照片复查三个位置
+
+第十一期共复查了 104 天。最初辨认和核对三条轨迹时用过其中 24 天。把这 24 天全部去掉，余下 80 天，三个位置逐日对照。
+
+| 查找位置 | 通过全部检查 | 判断 |
+| --- | ---: | --- |
+| M07 | 0 / 80 天 | 跨年轨迹未获验证。6 AU 和 500 AU 都是拿来试算的近心距，不能当成测量值。 |
+| T01 | 0 / 80 天 | 计入邻近光源后，证据不足以确认还有一颗星。 |
+| T02 | 21 / 80 天 | 推算的位置和已知恒星 S0-60 吻合，用作对照。 |
+
+未通过全部检查，仍可能有暗星被邻星遮住。这组比较使用第十一期已有的影像，没有新增观测。
+
+[查看逐日结果，下载 CSV](https://asmallboy.github.io/AI-Science/#ledger) · [核对原始记录](data/11/review.csv)
+
+<details>
+<summary>如何从原始记录重算这 80 天</summary>
+
+只要某天有一个目标的 `trained` 为真，就将这一天从三组中一起去掉。在剩下的日期中，对每个目标分别计算 `allpass` 为真的日期数。同一晚即使多个波段通过，也只计一次。
+
+```python
+import pandas as pd
+
+rows = pd.read_csv("data/11/review.csv")
+used = rows.loc[rows["trained"], "date"]
+common = rows.loc[~rows["date"].isin(used)]
+print(common["date"].nunique())
+print(common.groupby(["tag", "date"])["allpass"].any().groupby(level="tag").sum())
+```
+
+</details>
 
 [第 11 期 PDF](https://asmallboy.github.io/AI-Science/reports/GC-11.pdf) · [第 11 期网页](https://asmallboy.github.io/AI-Science/reports/11.html) · [数据与代码 ZIP](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/data/11/GC11-data.zip) · [逐夜交互图集](https://asmallboy.github.io/AI-Science/reports/atlas.html)
 
 ### 阅读与下载
 
-- [研究全文](https://asmallboy.github.io/AI-Science/) 通过 GitHub Pages 显示，手机或电脑均可打开。[复核结果](https://asmallboy.github.io/AI-Science/#evidence) 和 [资料库](https://asmallboy.github.io/AI-Science/#library) 可直接跳转。若仓库的 PDF 预览空白，请从 [报告目录](https://asmallboy.github.io/AI-Science/archive.html) 打开。
-- 完整单文件约 35.5 MB。在网页点击“单文件下载”，保存后用新版浏览器打开。内置十一期图文、逐夜交互图集、四份前期 PDF、37 份 CSV 和一张运动图。资料库可按文件名和格式查找原有 81 份资料。
+- [研究全文](https://asmallboy.github.io/AI-Science/) 通过 GitHub Pages 显示，手机或电脑均可打开。[复核结果](https://asmallboy.github.io/AI-Science/#report) 和 [资料库](https://asmallboy.github.io/AI-Science/#library) 可直接跳转。若仓库的 PDF 预览空白，请从 [报告目录](https://asmallboy.github.io/AI-Science/archive.html) 打开。
+- 完整单文件约 35.6 MB。在网页点击“单文件下载”，保存后用新版浏览器打开。内置十一期图文、逐夜交互图集、四份前期 PDF、37 份 CSV 和一张运动图。资料库可按文件名和格式查找原有 81 份资料。
 - 内置的分期图文将 ZIP 链接指向仓库。下载 ZIP、分期 PDF 和原始交付文件、查阅外部文献需要联网。[单文件在线副本](https://asmallboy.github.io/AI-Science/galactic-center.html) 与本目录的 `index.html` 一致。
 
-## 最近一次复核
+## 第十一期的原统计
 
-第 11 期使用 4,523 份成像文件，按日期、仪器、波段与检验批次分成 122 组，覆盖 104 个观测日。每个日期最多计一次。先分别检查两半影像上的亮峰，再让两种不同的星像模型同时拟合周围恒星。表中“同时通过”要求三项检查在同一组均通过。
+原报告对每个目标分别剔除初选时用过的观测日，所以最后一列的分母不同。
 
-| 目标 | 重建通过 | 两种拟合均通过 | 同时通过 | 去除原运动拟合日后同时通过 |
+第十一期使用 4,523 份成像文件，按日期、仪器、波段与检验批次分成 122 组，覆盖 104 个观测日。每个日期最多计一次。先分别检查两半影像上的亮峰，再让两种不同的星像模型同时拟合周围恒星。表中“同时通过”要求三项检查在同一组均通过。
+
+| 目标 | 重建通过 | 两种拟合均通过 | 同时通过 | 去除各自初选日后通过 |
 | --- | ---: | ---: | ---: | ---: |
 | M07 | 6 天 | 3 天 | 1 天 | 0 / 93 天 |
 | T01 | 5 天 | 0 天 | 0 天 | 0 / 95 天 |
 | T02（对照） | 47 天 | 48 天 | 40 天 | 28 / 91 天 |
 
-M07 唯一同时通过的观测日为 2019 年 6 月 30 日，这一天已参与原轨道拟合。2020 年 7 月 31 日的留出曝光中，M07 附近有可复现的亮峰，但结果依赖如何拟合邻星。T01 更容易与附近光源混淆。T02 很可能对应已编目的 S0-60。**尚未确认新的未编目恒星或速度纪录。**
+M07 唯一同时通过的观测日是 2019 年 6 月 30 日。这一天已经用来计算轨道，不能再用来验证轨道。
 
 - [逐组复核](data/11/review.csv) 与 [本轮调取文件清单](data/11/inventory.csv)
 - [2027–2034 年候选位置](data/11/forecast.csv) 与 [台站可见时段（UTC）](data/11/slots.csv)
