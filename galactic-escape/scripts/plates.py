@@ -48,7 +48,8 @@ def archive_plates():
         mass=RAW/f'2mass/{i}.fits.gz'
         pan=RAW/f'ps1/{i}.fits'
         cat=ascii.read(RAW/f'2mass/cat{i}.tbl',format='ipac')
-        s=15 if i==10 else 9
+        s=13 if i==10 else 9
+        ra0,dec0=move(r,2009.) if i==10 else (r.ra,r.dec)
         grid=np.meshgrid(*[np.linspace(s,-s,240)]*2)
         for j,path in enumerate([mass,pan]):
             h=fits.getheader(path)
@@ -69,10 +70,10 @@ def archive_plates():
                 row['ps1_stack_header_mjd']=h['MJD-OBS']
                 title='PS1   i   /   stack · '+str(int(when.jyear))
             a,d=move(r,when.jyear)
-            arr=cut(fits.getdata(path),w,r.ra,r.dec,grid)
+            arr=cut(fits.getdata(path),w,ra0,dec0,grid)
             show(ax[j],arr,title,s,3)
-            ax[j].add_patch(Circle(((a-r.ra)*np.cos(np.radians(r.dec))*3600,(d-r.dec)*3600),1.48 if j==0 else .92,fill=False,edgecolor=aqua,lw=.95))
-            ax[j].plot(0,0,marker='+',ms=7,mew=.9,color=amber)
+            ax[j].add_patch(Circle(((a-ra0)*np.cos(np.radians(dec0))*3600,(d-dec0)*3600),1.48 if j==0 else .92,fill=False,edgecolor=aqua,lw=.95))
+            ax[j].plot((r.ra-ra0)*np.cos(np.radians(dec0))*3600,(r.dec-dec0)*3600,marker='+',ms=7,mew=.9,color=amber)
         row['ra_2030'],row['dec_2030']=move(r,2030)
         rows.append(row)
         fig.savefig(FIG/f'plate-{i}.png',dpi=135)
