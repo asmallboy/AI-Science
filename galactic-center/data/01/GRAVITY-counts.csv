@@ -1,0 +1,5 @@
+﻿screen,maxima,kept,pairs,links,triples,repeat0,repeat1,repeat2,repeat3,all_tested,neg_margin
+positive_,670,572,66,76,1652,757,679,211,5,1649,198
+positive_strict_,670,299,35,31,117,50,45,22,0,117,12
+negative_,698,585,99,191,2521,781,1245,484,11,2506,210
+negative_strict_,698,287,44,72,470,96,244,126,4,470,51
