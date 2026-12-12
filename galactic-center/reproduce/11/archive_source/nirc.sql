@@ -1,0 +1,1 @@
+SELECT koaid,filehand,object,ra,dec,filter,elaptime,rotposn,utdatetime FROM koa_nirc2 WHERE ra BETWEEN 266.412 AND 266.422 AND dec BETWEEN -29.012 AND -29.003 AND camname='narrow' AND koaid > 'N2.20240418'

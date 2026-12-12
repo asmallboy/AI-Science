@@ -1,0 +1,1 @@
+SELECT koaid,filehand,object,ra,dec,ifilter,elaptime,pa_imag,utdatetime FROM koa_osiris WHERE ra BETWEEN 266.412 AND 266.422 AND dec BETWEEN -29.012 AND -29.003 AND koaid LIKE 'OI.202%' AND koaid > 'OI.20240418'

@@ -1,0 +1,1 @@
+SELECT dp_id,obs_creator_did,proposal_id,t_min,t_exptime,s_ra,s_dec,access_estsize,dataproduct_type,filter FROM ivoa.obscore WHERE s_ra BETWEEN 266.412 AND 266.422 AND s_dec BETWEEN -29.012 AND -29.003 AND instrument_name='ERIS'

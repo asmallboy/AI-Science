@@ -1,0 +1,1 @@
+Only for nonconverged central two-half fits. Solve the identical objective and bounds using direct non-negative amplitudes with trust-region reflective least squares. Do not replace any converged results. Keep the same gates and report coverage before and after. Shifted control trials are left as initially computed. Archive raw fit outputs for audit.

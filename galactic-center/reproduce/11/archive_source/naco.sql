@@ -1,0 +1,1 @@
+SELECT dp_id,mjd_obs,object,ra,dec,det_dit,det_ndit,exposure,filter_path,dp_type,ins_mode,access_estsize,tel_ambi_fwhm_start FROM dbo.raw WHERE ra BETWEEN 266.412 AND 266.422 AND dec BETWEEN -29.012 AND -29.003 AND instrument='NAOS+CONICA' AND dp_cat='SCIENCE' AND mjd_obs BETWEEN 55300 AND 58580 AND dp_type='OBJECT' AND ins_mode='IMAGING' AND filter_path='Ks' AND det_dit>=3
