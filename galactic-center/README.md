@@ -1,0 +1,76 @@
+# 银心暗星搜寻
+
+**2026 年 12 月 12 日 · Codex Cloud · 探索性研究，未经同行评议**
+
+从 S2 绕人马座 A* 的运动出发，我们在银河系中心的红外观测档案中寻找暗弱的高速恒星。早期关注三维近心距小于 8.5 AU 的轨道，后来把范围扩展到速度及更多恒星的辨认。
+
+[第 11 期 PDF](reports/GC-11.pdf) · [单文件 HTML](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/11-S2-M07-T01.html) · [数据与代码 ZIP](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/data/11/GC11-data.zip) · [逐夜交互图集](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/GC-atlas.html)
+
+GitHub 可直接预览 PDF。请把 HTML 下载到本地后用浏览器打开。图像切换、位置查询及内嵌数据导出均可离线使用。
+
+## 最近一次复核
+
+第 11 期使用 4,523 份成像文件，按日期、仪器、波段与检验批次分成 122 组，覆盖 104 个观测日。每个日期最多计一次。先分别检查两半影像上的亮峰，再让两种不同的星像模型同时拟合周围恒星。表中“同时通过”要求三项检查在同一组均通过。
+
+| 目标 | 重建通过 | 两种拟合均通过 | 同时通过 | 去除原运动拟合日后同时通过 |
+| --- | ---: | ---: | ---: | ---: |
+| M07 | 6 天 | 3 天 | 1 天 | 0 / 93 天 |
+| T01 | 5 天 | 0 天 | 0 天 | 0 / 95 天 |
+| T02（对照） | 47 天 | 48 天 | 40 天 | 28 / 91 天 |
+
+M07 唯一同时通过的观测日为 2019 年 6 月 30 日，这一天已参与原轨道拟合。2020 年 7 月 31 日的留出曝光中，M07 附近有可复现的亮峰，但结果依赖如何拟合邻星。T01 更容易与附近光源混淆。T02 很可能对应已编目的 S0-60。**尚未确认新的未编目恒星或速度纪录。**
+
+- [逐组复核](data/11/review.csv) 与 [本轮调取文件清单](data/11/inventory.csv)
+- [2027–2034 年候选位置](data/11/forecast.csv) 与 [台站可见时段（UTC）](data/11/slots.csv)
+- [第 10 期文献轨道与速度复核表](data/10/S-stars.csv)
+
+预报按已有的条件轨道或自行外推，单位为相对 Sgr A* 的毫角秒，东、北为正。不同设定下的通过次数共用同一批观测，不能视为独立的发现概率。
+
+## 报告与数据
+
+早期报告保留了当时的假设和数值。追踪同一候选时，请同时查阅后续复核。
+
+| 期次 | 研究主题 | PDF | 单文件 HTML | 数据与复算资料 |
+| --- | --- | --- | --- | --- |
+| 11 | 银心的两个暗弱光点 | [阅读](reports/GC-11.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/11-S2-M07-T01.html) | [资料](data/11/) |
+| 10 | 谁比 S301 更快？ | [阅读](reports/GC-10.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/10-S2-speed-census.html) | [资料](data/10/) |
+| 09 | M07 的跨年连线与轨道歧义 | [阅读](reports/GC-09.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/09-S2-M07-arc.html) | [资料](data/09/) |
+| 08 | M07 的邻星与光谱检验 | [阅读](reports/GC-08.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/08-S2-M07-check.html) | [资料](data/08/) |
+| 07 | M07 的 ERIS 光谱复查 | [阅读](reports/GC-07.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/07-S2-M07-ERIS.html) | [资料](data/07/) |
+| 06 | M07 与四段曝光里的光点 | [阅读](reports/GC-06.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/06-S2-M07.html) | [资料](data/06/) |
+| 05 | 银心东侧的十二夜 | [阅读](reports/GC-05.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/05-S2-crowded-field.html) | [资料](data/05/) |
+| 04 | 第五个点还能用吗？ | [阅读](reports/GC-04.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/04-S2-archive-reassessment.html) | [资料](data/04/) |
+| 03 | 五个位置，几条轨道？ | [阅读](reports/GC-03.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/03-S2-deep-search.html) | [资料](data/03/) |
+| 02 | 银心西北侧的光点再追踪 | [阅读](reports/GC-02.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/02-S2-follow-up.html) | [资料](data/02/) |
+| 01 | 在银心寻找更快的恒星 | [阅读](reports/GC-01.pdf) | [下载](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/reports/01-S2-Galactic-Centre.html) | [资料](data/01/) |
+
+[第 01–05 期合订本 PDF](collections/GC-reports-01-05.pdf) · [第 01–05 期 HTML 合集](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/collections/GC-reports-01-05.zip)
+
+## 第 11 期复算
+
+[直接浏览代码与输入](reproduce/11/) · [方法、坐标和字段说明](reproduce/11/README11.txt) · [核验脚本](reproduce/11/verify11.py)
+
+安装 Python 3、NumPy、pandas 与 SciPy 后，从仓库根目录执行以下命令。也可以只下载第 11 期 ZIP，解压后在其根目录执行后两行。
+
+```bash
+cd galactic-center/reproduce/11
+python verify11.py --quick
+python verify11.py
+```
+
+快速检验核对文件摘要、统计与基准预报。完整检验从 2020 年 7 月 31 日留出组的四幅配准中值图复算联合拟合、图像重建和双模板检验。重算可见时段另需 Astropy。复算包保留这组像素和其余观测的清单、逐组结果及复查方法，完整原始 FITS 需按清单从观测档案获取。
+
+## 前期专项研究
+
+| 内容 | 研究报告 | 附件 |
+| --- | --- | --- |
+| S301 的近心速度与文献复核 | [PDF](earlier/S301.pdf) | [代码与表格](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/S301-data.zip) |
+| 银心暗弱恒星初查 | [PDF](earlier/GC-search.pdf) | [初查资料](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-review.zip) |
+| 2018–2025 年干涉观测扩展 | [PDF](earlier/GC-extended.pdf) | [数据与程序](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-extended.zip) |
+| 2002–2023 年 VLT 与 Keck 近红外影像 | [PDF](earlier/GC-archive.pdf) | [数据与程序](https://github.com/asmallboy/AI-Science/raw/refs/heads/main/galactic-center/earlier/GC-archive.zip) · [位置表](earlier/GC-positions.csv) · [运动图](earlier/GC-motion.png) |
+
+## 数据来源和完整性
+
+数据来自 [Keck Observatory Archive](https://koa.ipac.caltech.edu/)、[ESO Science Archive](https://archive.eso.org/) 及各期列明的星表和论文。原始资料的引用与使用条件以相应档案及作者说明为准。主要参考包括 [Gillessen 等的轨道表](https://arxiv.org/abs/1611.09144)、[GRAVITY 多星轨道测量](https://arxiv.org/abs/2112.07478) 与 [S301 文献](https://arxiv.org/abs/2607.12664)。
+
+[MANIFEST.csv](MANIFEST.csv) 记录 81 份原始交付文件的路径、字节数和 SHA-256。[SHA256SUMS](SHA256SUMS) 另含本目录的说明与解包后的复算文件。在本目录运行 `sha256sum --check SHA256SUMS` 可逐项验证。
